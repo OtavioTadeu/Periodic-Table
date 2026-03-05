@@ -1,0 +1,148 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;900&display=swap');
+
+* {
+    margin: 0;
+}
+
+:root {
+    --alkali-metal: #ef476f;
+    --alkaline-earth: #073b4c;
+    --lanthanide: #06d6a0;
+    --actinide: #118ab2;
+    --transition-metal: #4cc9f0;
+    --post-transition: #72efdd;
+    --metalloid: #ff9f1c;
+    --other-nonmetal: #7b2cbf;
+    --halogen: #ffd166;
+    --noble-gas: #aacc00;
+    --unknown: #f15bb5;
+}
+
+.legend-container {
+    margin-top: 30px;
+    padding: 15px;
+    background-color: white;
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+    display: inline-block; /* Ajusta ao conteúdo */
+}
+
+.legend-container h3 {
+    font-family: 'Segoe UI', sans-serif;
+    font-size: 1rem;
+    margin-bottom: 10px;
+    color: #333;
+    text-align: center;
+}
+
+.legend-table {
+    border-collapse: separate;
+    border-spacing: 8px;
+}
+
+.legend-item {
+    width: 150px;
+    height: 40px;
+    text-align: center;
+    vertical-align: middle;
+    font-size: 0.75rem;
+    font-weight: bold;
+    border-radius: 4px;
+    border: 1px solid rgba(0,0,0,0.1);
+    font-family: 'Segoe UI', sans-serif;
+    /* Reutiliza as cores que já definimos no :root anteriormente */
+}
+
+/* Garante que o texto em fundos escuros fique branco na legenda também */
+.legend-item.alkali, 
+.legend-item.alkaline, 
+.legend-item.non-metal {
+    color: white;
+}
+
+td {
+    height: 90px;
+    padding: 5px;
+    box-sizing: border-box;
+    border: 1px solid black;
+    text-align: center;
+    width: 3%;
+}
+
+td[colspan] {
+    border: none;
+}
+
+.sym {
+    font-family: 'Inter', 'Segoe UI', Tahoma, sans-serif;
+    font-weight: 900;
+    font-size: 2.2rem;
+    line-height: 1;
+}
+
+.num,
+.name,
+.weight {
+    font-family: 'Segoe UI', sans-serif;
+    font-weight: 700;
+    font-size: 0.80rem;
+    color: rgba(0, 0, 0, 0.8);
+}
+
+.alkali {
+    background-color: var(--alkali-metal);
+    color: white;
+}
+
+.alkaline {
+    background-color: var(--alkaline-earth);
+    color: white;
+}
+
+.lanthanide {
+    background-color: var(--lanthanide);
+    color: white;
+}
+
+.actinide {
+    background-color: var(--actinide);
+    color: white;
+}
+
+.transition {
+    background-color: var(--transition-metal);
+}
+
+.post-trans {
+    background-color: var(--post-transition);
+}
+
+.metalloid {
+    background-color: var(--metalloid);
+}
+
+.non-metal {
+    background-color: var(--other-nonmetal);
+    color: white;
+}
+
+.halogen {
+    background-color: var(--halogen);
+}
+
+.noble-gas {
+    background-color: var(--noble-gas);
+}
+
+.element {
+    border: 2px solid rgba(255, 255, 255, 0.3);
+    border-radius: 4px;
+    transition: transform 0.2s;
+}
+
+.element:hover {
+    transform: scale(1.1);
+    z-index: 10;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+    cursor: pointer;
+}
